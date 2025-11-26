@@ -1,0 +1,26 @@
+{
+  "first_names": [
+    "Mehmet", "Ahmet", "Mustafa", "Ali", "Hüseyin", "Ayşe", "Fatma", "Zeynep", "Hatice", "Emine",
+    "Murat", "Yusuf", "Hasan", "İbrahim", "Ömer", "Elif", "Merve", "Selin", "Büşra", "Özge",
+    "Emre", "Burak", "Serkan", "Kemal", "Cem", "Esra", "Sibel", "Gül", "Nurcan", "Aylin",
+    "Can", "Efe", "Eren", "Berk", "Deniz", "Ada", "Zehra", "İrem", "Melis", "Sude",
+    "Kerem", "Oğuz", "Arda", "Alp", "Kaan", "Azra", "Nehir", "Defne", "Ela", "Lara",
+    "Tolga", "Ufuk", "Volkan", "Selim", "Tarık", "Pınar", "Serap", "Aysel", "Dilek", "Filiz",
+    "Onur", "Halil", "Salih", "Ramazan", "Recep", "Meryem", "Şerife", "Süheyla", "Gülay", "Sevgi",
+    "Adem", "Bayram", "Cemal", "Davut", "Erhan", "Hülya", "İpek", "Jale", "Kezban", "Leyla",
+    "Osman", "Samet", "Taner", "Uğur", "Veli", "Yasemin", "Zeliha", "Aslı", "Burcu", "Cansu",
+    "Fatih", "Gökhan", "İsmail", "Kadir", "Mahmut", "Nalan", "Özlem", "Perihan", "Rabia", "Şule"
+  ],
+  "last_names": [
+    "Yılmaz", "Kaya", "Demir", "Şahin", "Çelik", "Yıldız", "Yıldırım", "Öztürk", "Aydın", "Özdemir",
+    "Arslan", "Doğan", "Kılıç", "Aslan", "Çetin", "Kara", "Koç", "Kurt", "Özkan", "Şimşek",
+    "Polat", "Erdoğan", "Aksoy", "Acar", "Güneş", "Özgür", "Aktaş", "Türk", "Taş", "Güler",
+    "Çakır", "Özer", "Avcı", "Kaplan", "Demirci", "Yavuz", "Korkmaz", "Çiftçi", "Özay", "Keskin",
+    "Tekin", "Bulut", "Duman", "Özen", "Tuncer", "Erdem", "Toprak", "Başar", "Işık", "Çolak",
+    "Ayhan", "Özkaya", "Durmaz", "Turan", "Bayram", "Akın", "Sarı", "Uzun", "Bozkurt", "Parlak",
+    "Göktürk", "Sezer", "Akgül", "Yalçın", "Eren", "Altın", "Uçar", "Çetinkaya", "Güven", "Şen",
+    "Karaca", "Özmen", "Akyüz", "Zengin", "Topal", "Dinç", "Güzel", "Çağlar", "Sönmez", "Ateş",
+    "Akyol", "Çakıcı", "Koçak", "Yılmazer", "Yücel", "Balcı", "Önal", "Karakaya", "Özkara", "Demiral",
+    "Bostan", "Ceylan", "İnan", "Tuna", "Öztop", "Dağ", "Orhan", "Ay", "Gürbüz", "Ekinci"
+  ]
+}

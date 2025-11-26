@@ -1,0 +1,26 @@
+{
+  "first_names": [
+    "Muhammad", "Ahmad", "Haji", "Abdul", "Mohd", "Siti", "Nur", "Hajah", "Awang", "Dayang",
+    "Hassanal", "Aziz", "Rahman", "Ali", "Hassan", "Fatimah", "Aminah", "Azizah", "Khairul", "Noor",
+    "Azlan", "Hafiz", "Izzat", "Firdaus", "Ridhwan", "Nurul", "Aina", "Atiqah", "Amirah", "Balqis",
+    "Danial", "Hakim", "Irfan", "Zulkifli", "Syafiq", "Qayyum", "Qistina", "Rabiatul", "Safiyyah", "Huda",
+    "Faizal", "Amir", "Razak", "Zainul", "Azman", "Suraya", "Mariam", "Khadijah", "Rashidah", "Zaleha",
+    "Ismail", "Yusof", "Omar", "Othman", "Kamil", "Nabilah", "Farah", "Laila", "Nadia", "Sarah",
+    "Arif", "Iqbal", "Kamal", "Luqman", "Mustafa", "Raudhah", "Sofea", "Syahirah", "Syakira", "Zahra",
+    "Adib", "Farhan", "Hafizul", "Ibrahim", "Jalil", "Aisyah", "Dalilah", "Hanisah", "Maisarah", "Najihah",
+    "Aiman", "Fahmi", "Hafizan", "Imran", "Suhaimi", "Fatihah", "Hazirah", "Nabilah", "Nasuha", "Syafinaz",
+    "Azhar", "Bakar", "Hamid", "Jamil", "Salleh", "Aishah", "Asma", "Halimah", "Rohani", "Zaharah"
+  ],
+  "last_names": [
+    "Abdullah", "Ahmad", "Ali", "Hassan", "Ibrahim", "Ismail", "Mahmud", "Mohammad", "Omar", "Othman",
+    "Rahman", "Salleh", "Yusof", "Zakaria", "Aziz", "Haji", "Manaf", "Noor", "Said", "Sulaiman",
+    "Abdul", "Bakar", "Hamid", "Hussein", "Karim", "Latif", "Majid", "Ramli", "Taib", "Yahya",
+    "Awang", "Damit", "Halim", "Idris", "Jalil", "Kassim", "Mamat", "Nasir", "Sharif", "Tahir",
+    "Azman", "Daud", "Ghani", "Harun", "Jaafar", "Kamil", "Malek", "Razak", "Samad", "Yaacob",
+    "Amin", "Basir", "Fadil", "Hashim", "Jamil", "Khalid", "Masri", "Rashid", "Sani", "Zain",
+    "Amir", "Bakri", "Farid", "Hanafi", "Jamal", "Kadir", "Musa", "Rosli", "Saad", "Zaki",
+    "Aris", "Basri", "Fauzi", "Hasan", "Jani", "Kamaruddin", "Mustafa", "Saari", "Salim", "Zulkifli",
+    "Arshad", "Baharom", "Fadzil", "Hakim", "Jamali", "Khalil", "Nawi", "Saat", "Seman", "Zulkarnain",
+    "Asri", "Bahari", "Faizal", "Hamzah", "Jamalludin", "Khairuddin", "Nordin", "Salehan", "Seman", "Zulfadli"
+  ]
+}

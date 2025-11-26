@@ -1,0 +1,26 @@
+{
+  "first_names": [
+    "Jose", "Maria", "Juan", "Ana", "Pedro", "Antonio", "Rosa", "Manuel", "Carmen", "Francisco",
+    "Luis", "Isabel", "Miguel", "Teresa", "Carlos", "Josefa", "Ramon", "Luz", "Jesus", "Rosario",
+    "Fernando", "Cristina", "Ricardo", "Angela", "Roberto", "Elena", "Eduardo", "Sofia", "Rafael", "Mariana",
+    "Alejandro", "Patricia", "Diego", "Laura", "Gabriel", "Monica", "Daniel", "Beatriz", "Jorge", "Lucia",
+    "Marco", "Gabriela", "Paolo", "Angelica", "Andres", "Michelle", "Emmanuel", "Jasmine", "Joshua", "Nicole",
+    "John", "Mary", "Mark", "Grace", "Paul", "Rose", "Matthew", "Joy", "Luke", "Faith",
+    "Angelo", "Angel", "Christian", "Christine", "Michael", "Michelle", "Anthony", "Andrea", "James", "Anna",
+    "Joseph", "Marie", "David", "Jane", "Peter", "Sarah", "Andrew", "Sophia", "Vincent", "Emma",
+    "Nathan", "Katrina", "Ryan", "Isabel", "Kevin", "Diana", "Kenneth", "Eliza", "Bryan", "Victoria",
+    "Ronaldo", "Carmela", "Raul", "Delia", "Salvador", "Esperanza", "Victor", "Gloria", "Rodrigo", "Imelda"
+  ],
+  "last_names": [
+    "Santos", "Reyes", "Cruz", "Bautista", "Garcia", "Mendoza", "Flores", "Gonzales", "Torres", "Rivera",
+    "Ramos", "Lopez", "Castillo", "Aquino", "Fernandez", "Villanueva", "Dela Cruz", "Martinez", "Mercado", "Perez",
+    "Castro", "Sanchez", "Francisco", "Morales", "Pascual", "Tan", "Lim", "Romero", "Navarro", "Santiago",
+    "Diaz", "Rodriguez", "Manalo", "Valdez", "Hernandez", "Aguilar", "Gutierrez", "Dominguez", "Luna", "Marquez",
+    "Velasco", "Soriano", "Ramirez", "Domingo", "Miranda", "Salazar", "Gomez", "Medina", "Navarro", "Silva",
+    "Espinosa", "Vargas", "Campos", "Estrada", "Rosales", "Jimenez", "Suarez", "Alvarez", "Rojas", "Ortega",
+    "Santos", "Cortez", "Sarmiento", "Valencia", "Esguerra", "Tolentino", "Pangilinan", "Ocampo", "Enriquez", "Salvador",
+    "Magno", "Villarosa", "Dimaculangan", "Beltran", "Macapagal", "Fernandes", "Hermosa", "Aguirre", "Zamora", "Sy",
+    "Chua", "Uy", "Go", "Lee", "Ng", "Ong", "Chan", "Co", "Yap", "Tiu",
+    "Wong", "Yang", "Huang", "Chen", "Wu", "Lin", "Guo", "Li", "Wang", "Zhang"
+  ]
+}

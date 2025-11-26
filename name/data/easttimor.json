@@ -1,0 +1,26 @@
+{
+  "first_names": [
+    "José", "Maria", "Manuel", "Francisco", "António", "Ana", "Isabel", "Teresa", "Carlos", "João",
+    "Paulo", "Pedro", "Miguel", "Rui", "Fernando", "Rosa", "Joaquim", "Filipe", "Luís", "Mariana",
+    "Domingos", "Sebastião", "Vicente", "Mateus", "Tomás", "Catarina", "Beatriz", "Inês", "Sofia", "Joana",
+    "Alexandre", "Rafael", "Gabriel", "Daniel", "Ricardo", "Cristina", "Paula", "Marta", "Sandra", "Carla",
+    "Agostinho", "Afonso", "Alberto", "Alfredo", "Amaro", "Angelina", "Antónia", "Aurora", "Bárbara", "Benedita",
+    "Caetano", "Cristóvão", "Dinis", "Duarte", "Eduardo", "Clara", "Diana", "Eduarda", "Elisa", "Fernanda",
+    "Feliciano", "Gaspar", "Gonçalo", "Guilherme", "Henrique", "Gabriela", "Helena", "Irene", "Júlia", "Laura",
+    "Jacinto", "Jorge", "Leandro", "Lourenço", "Lucas", "Leonor", "Lídia", "Lúcia", "Manuela", "Mónica",
+    "Martinho", "Matias", "Nicolau", "Nuno", "Óscar", "Márcia", "Natália", "Olívia", "Patrícia", "Raquel",
+    "Rogério", "Salvador", "Simão", "Tiago", "Vasco", "Rita", "Sara", "Sílvia", "Susana", "Vera"
+  ],
+  "last_names": [
+    "da Silva", "dos Santos", "Soares", "Gusmão", "da Costa", "Alves", "Pereira", "Fernandes", "Martins", "de Jesus",
+    "Freitas", "Araújo", "Belo", "Conceição", "Monteiro", "Rodrigues", "Amaral", "Cardoso", "Correia", "Gonçalves",
+    "Lopes", "Marques", "Mendes", "Oliveira", "Pires", "Ramos", "Ribeiro", "Sanches", "Tavares", "Teixeira",
+    "Almeida", "Barros", "Carvalho", "Castro", "Dias", "Ferreira", "Gomes", "Henriques", "Lima", "Machado",
+    "Morais", "Neves", "Nunes", "Pacheco", "Pinto", "Reis", "Rocha", "Saraiva", "Sarmento", "Simões",
+    "Andrade", "Antunes", "Barbosa", "Borges", "Braga", "Cabral", "Campos", "Carneiro", "Coelho", "Cruz",
+    "Duarte", "Faria", "Fonseca", "Franco", "Garcia", "Guerreiro", "Horta", "Jorge", "Leite", "Lourenço",
+    "Macedo", "Magalhães", "Maia", "Matos", "Moreira", "Moura", "Nascimento", "Nogueira", "Paiva", "Pereira",
+    "Pinheiro", "Quaresma", "Queiroz", "Raposo", "Rego", "Resende", "Rosa", "Sá", "Santana", "Silva",
+    "Sousa", "Torres", "Vargas", "Vaz", "Viana", "Vicente", "Vieira", "Xavier", "Ximenes", "Zenha"
+  ]
+}

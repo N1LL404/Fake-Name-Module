@@ -1,0 +1,26 @@
+{
+  "first_names": [
+    "Andreas", "Georgios", "Christos", "Nikos", "Panagiotis", "Maria", "Eleni", "Sofia", "Katerina", "Anna",
+    "Constantinos", "Dimitris", "Michalis", "Petros", "Stavros", "Despina", "Ioanna", "Vasiliki", "Christina", "Antonia",
+    "Yiannis", "Costas", "Marios", "Alexandros", "Theodoros", "Anastasia", "Athena", "Evangelia", "Georgia", "Irene",
+    "Savvas", "Stelios", "Takis", "Vassilis", "Angelos", "Demetra", "Elena", "Fotini", "Koula", "Loukia",
+    "Antonis", "Christodoulos", "Kyriakos", "Pavlos", "Sotiris", "Androula", "Chara", "Kalliopi", "Maroula", "Ourania",
+    "Achilleas", "Cosmas", "Giorgos", "Ioannis", "Loukas", "Aggeliki", "Dimitra", "Elpida", "Kiki", "Marianna",
+    "Charalambos", "Christoforos", "Demetrios", "Neofytos", "Spyros", "Chrysanthi", "Eleftheria", "Nikki", "Panagiota", "Stella",
+    "Aristos", "Fanos", "Kyriakos", "Nikolas", "Pantelis", "Androniki", "Chrysoula", "Efthymia", "Lena", "Sophia",
+    "Christodoulos", "Georgios", "Kyriakos", "Marios", "Nicos", "Anna", "Eleni", "Katerina", "Maria", "Vasiliki",
+    "Kyriakos", "Stavros", "Yiorgos", "Makis", "Renos", "Aphrodite", "Chrysa", "Evi", "Helen", "Paraskevi"
+  ],
+  "last_names": [
+    "Papadopoulos", "Georgiou", "Christodoulou", "Nicolaou", "Constantinou", "Andreou", "Demetriou", "Ioannou", "Michaelidou", "Petrou",
+    "Savvidou", "Charalambous", "Philippou", "Kyriacou", "Antoniou", "Sophocleous", "Theodorou", "Panayiotou", "Stylianou", "Stavrou",
+    "Vasiliou", "Loizou", "Makris", "Hadjicosta", "Panayi", "Antoniades", "Christofi", "Hadjigeorgiou", "Michaelides", "Xynas",
+    "Achilleos", "Christofides", "Hadjiyiannis", "Kyprou", "Louca", "Neocleous", "Socratous", "Yiannaki", "Zenios", "Aristidou",
+    "Chrysostomou", "Evangelou", "Hadjisavvas", "Ioannides", "Koutsouras", "Nicolaides", "Pavlides", "Savva", "Yiasemides", "Agathangelou",
+    "Constantis", "Efthymiou", "Hadjipanayi", "Karaolis", "Loizides", "Patsalides", "Solomou", "Vrettakis", "Yiallouridis", "Aristodemou",
+    "Chrysanthou", "Erotokritou", "Hadjioannou", "Kyprianou", "Moustakas", "Nicolaidis", "Papageorgiou", "Skordis", "Varnavas", "Zorpas",
+    "Chrysostomidis", "Economidis", "Hadjistavrou", "Kikiridis", "Maratheftis", "Pilavas", "Sergiou", "Vasileiadis", "Xenophontos", "Zittis",
+    "Anastasiou", "Cleanthous", "Diakou", "Hadjitheoris", "Lysandrou", "Nicolaidou", "Paphitis", "Soteriou", "Xenofontos", "Yiannoudes",
+    "Antoniades", "Chrysostomou", "Eleftheriou", "Hadjiloizou", "Kyriakou", "Marios", "Nicolaidis", "Pantelides", "Stefanou", "Yiangou"
+  ]
+}

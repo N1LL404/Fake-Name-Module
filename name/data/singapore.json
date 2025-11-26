@@ -1,0 +1,26 @@
+{
+  "first_names": [
+    "Wei", "Hui", "Ming", "Ling", "Jun", "Xin", "Yi", "Jia", "Kai", "Yan",
+    "Hao", "Qi", "Rui", "Yu", "Zhi", "Chen", "Li", "Mei", "Wen", "Feng",
+    "Ah", "Kumar", "Raj", "Priya", "Siti", "Fatimah", "Muhammad", "Ali", "Raj", "Suresh",
+    "David", "Rachel", "Daniel", "Sarah", "Marcus", "Emily", "Brandon", "Chloe", "Ryan", "Nicole",
+    "Jason", "Michelle", "Kevin", "Jasmine", "Jonathan", "Amanda", "Benjamin", "Vanessa", "Nicholas", "Natalie",
+    "Wei Jie", "Hui Ling", "Ming Hui", "Ling Er", "Jun Hao", "Xin Yi", "Yi Ting", "Jia Hui", "Kai Wen", "Yan Ting",
+    "Zhi Hao", "Chen Xi", "Li Ting", "Mei Ling", "Wen Xuan", "Feng Ying", "Jie Min", "Yun Hui", "Xiang Wei", "Shi Hui",
+    "Arun", "Deepak", "Karthik", "Lakshmi", "Nisha", "Praveen", "Ravi", "Sanjay", "Usha", "Vikram",
+    "Aziz", "Dina", "Farah", "Hana", "Idris", "Jalil", "Laila", "Noor", "Omar", "Qasim",
+    "Alicia", "Brian", "Christine", "Derek", "Elizabeth", "Felix", "Grace", "Henry", "Iris", "Jack"
+  ],
+  "last_names": [
+    "Tan", "Lim", "Lee", "Ng", "Ong", "Wong", "Goh", "Chua", "Chan", "Koh",
+    "Teo", "Ang", "Yeo", "Tay", "Ho", "Low", "Sim", "Chia", "Toh", "Lau",
+    "Kumar", "Singh", "Rajan", "Nair", "Krishnan", "Pillai", "Gopal", "Reddy", "Sharma", "Gupta",
+    "Abdullah", "Ahmad", "Hassan", "Ibrahim", "Ismail", "Mohamed", "Rahman", "Salleh", "Yusof", "Zakaria",
+    "Chen", "Wang", "Zhang", "Liu", "Yang", "Huang", "Zhao", "Wu", "Zhou", "Xu",
+    "Tan Ah", "Lim Ah", "Lee Ah", "Ng Ah", "Ong Ah", "Wong Ah", "Goh Ah", "Chua Ah", "Chan Ah", "Koh Ah",
+    "Raj", "Krishnamurthy", "Subramaniam", "Ramasamy", "Sundaram", "Balakrishnan", "Venkatesh", "Natarajan", "Ranganathan", "Srinivasan",
+    "Iskandar", "Karim", "Latif", "Majid", "Nasir", "Rashid", "Sharif", "Tahir", "Wahid", "Zain",
+    "Brown", "Smith", "Johnson", "Williams", "Jones", "Taylor", "Anderson", "Thomas", "White", "Martin",
+    "Fernandez", "Pereira", "D'Souza", "Rodrigues", "Fernandes", "Silva", "Monteiro", "Rebello", "Sequeira", "Lobo"
+  ]
+}
